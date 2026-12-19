@@ -460,7 +460,6 @@
     <div id="letter-view">
         <div class="love-letter">
             <button class="close-btn" onclick="closeLetter()">×</button>
-                    To
             <h2>hager's,Birthday</h2>
             <p>Just as you discovered these hidden hearts, you have now found this message.</p>
             <p>I cherish every moment I spend with you, because I have the best friend..</p>
